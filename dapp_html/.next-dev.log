@@ -1,0 +1,16 @@
+
+> dapp_html@0.1.0 dev
+> next dev --hostname 127.0.0.1
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 820ms
+Creating turbopack project { dir: 'F:\\node\\first_dapp\\dapp_html', testMode: true }
+
+○ Compiling / ...
+ GET / 200 in 11.4s (next.js: 10.7s, application-code: 696ms)
+ HEAD / 200 in 78ms (next.js: 5ms, application-code: 73ms)
+[browser] Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+[browser] [Reown Config] Failed to fetch remote project configuration. Using local/default values. Error: HTTP status code: 403
+✓ Compiled in 209ms
